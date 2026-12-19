@@ -41,21 +41,25 @@ type(i)
 ```
 
 ### float
+
 - Numbers with decimal points
 - Example: `3.14`, `-0.5`
 
 Example:
+
 ```python
 f = 54.23
 type(f)
 ```
 
 ### complex
+
 - Numbers with a real and imaginary part
 - The imaginary part uses `j` or `J`
 - Example: `2 + 3j`
 
 Example:
+
 ```python
 c = 4 + 3j
 type(c)
@@ -66,11 +70,13 @@ Note: `2 + 3k` is invalid because Python only accepts `j` or `J` for imaginary n
 ## 2. Text Type
 
 ### str
+
 - Text values stored in quotes
 - Use single quotes, double quotes, or triple quotes
 - Example: `'Hello'`, `"Hello"`, `'''Hello'''`
 
 Examples:
+
 ```python
 str1 = 'Welcome'
 print(str1)
@@ -95,12 +101,14 @@ type(s3)
 Sequence types store items in order.
 
 ### list
+
 - Ordered collection
 - Mutable (can change)
 - Can hold different data types
 - Example: `[1, "apple", True]`
 
 Example:
+
 ```python
 l = [1, "apple", True]
 print(type(l))
@@ -108,11 +116,13 @@ print(l)
 ```
 
 ### tuple
+
 - Ordered collection
 - Immutable (cannot change after creation)
 - Example: `(3, "Mango", False)`
 
 Example:
+
 ```python
 t = (10.5, 20.3)
 print(t)
@@ -120,11 +130,13 @@ type(t)
 ```
 
 ### range
+
 - Immutable sequence of numbers
 - Useful for loops
 - Example: `range(1, 10)`
 
 Example:
+
 ```python
 r = range(1, 10)
 print(r)
@@ -134,11 +146,13 @@ print(type(r))
 ## 4. Mapping Type
 
 ### dict
+
 - Stores data as key-value pairs
 - Keys must be unique
 - Example: `{"name": "Alice", "age": 25}`
 
 Example:
+
 ```python
 d = {"id": 101, "role": "admin"}
 type(d)
@@ -149,11 +163,13 @@ type(d)
 Set types are unordered and store unique values.
 
 ### set
+
 - Unordered collection
 - Duplicate values are removed
 - Example: `{101, 102, 103}`
 
 Example:
+
 ```python
 s = {101, 102, 103}
 print(s)
@@ -161,10 +177,12 @@ print(type(s))
 ```
 
 ### frozenset
+
 - Immutable set
 - Cannot change after creation
 
 Example:
+
 ```python
 fr = frozenset([1, 2, 3])
 print(fr)
@@ -174,10 +192,12 @@ print(type(fr))
 ## 6. Boolean and None Types
 
 ### bool
+
 - Only two values: `True` or `False`
 - Used for logic and conditions
 
 Example:
+
 ```python
 b = True
 print(b)
@@ -185,10 +205,12 @@ print(type(b))
 ```
 
 ### NoneType
+
 - Represents no value
 - Used for empty or missing data
 
 Example:
+
 ```python
 age = None
 print(age)
@@ -204,6 +226,7 @@ print(type(age))
 ## Summary
 
 This notebook is a beginner-friendly guide to Python data types. It helps you learn:
+
 - how values are stored
 - the difference between types
 - basic Python coding with data types
