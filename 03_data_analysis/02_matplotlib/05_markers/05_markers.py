@@ -18,7 +18,7 @@ plt.plot(
     label="Scores"
 )
 plt.title("Markers Example")
-plt.xlabel("Test")
+plt.xlabel("test")
 plt.ylabel("Score")
 plt.legend()
 plt.show()
