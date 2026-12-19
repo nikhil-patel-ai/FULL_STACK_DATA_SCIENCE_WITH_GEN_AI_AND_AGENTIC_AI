@@ -19,7 +19,7 @@ No external packages are required.
 
 ## Usage
 
-Open [OTP-Generator.ipynb](otp-generator.ipynb) and run the Python cell:
+Open [OTP-Generator.ipynb](OTP-Generator.ipynb) and run the Python cell:
 
 ```python
 import secrets
