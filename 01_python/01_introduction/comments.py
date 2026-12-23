@@ -1,21 +1,17 @@
-#Python Comments
+# Python Comments
 
-#This is a single line comment
-#Use hash for comment
-#Python supports single line and multi-line comments
-#Single and double quotes for single line comments and triple quotes for multi-line comments
-#Comments is mostly used to explain codes
+# A single-line comment starts with a hash symbol.
+# Python ignores comments during execution.
 
-## Single and double qoutes for single line comments example
+# Use multiple hash-prefixed lines for a longer comment.
+# My name is Nikhil Patel.
+# I am learning Full Stack Data Science with Gen AI and Agentic AI.
 
-c = 90
-'This is comments in single quotes for single line'
+# Triple-quoted text is a string, not a comment.
+"""
+This is a multi-line string.
+It can be used as a docstring when placed first in a module,
+function, or class.
+"""
 
-## Multi-line Comments
-'''
-Myself Nikhil Patel
-I'm from Madhya Pradesh
-I am currently Learning Full Stack Data Science with Gen AI 
-'''
-
-'''-we can also use tripple quotes in single line comments'''
+print("Hello, Python!")
