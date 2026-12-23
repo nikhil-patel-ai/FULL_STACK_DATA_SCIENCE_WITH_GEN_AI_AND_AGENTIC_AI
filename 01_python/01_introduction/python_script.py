@@ -75,10 +75,10 @@ print(10 + 20)
 print(50 - 20)
 print(5 * 4)
 print(20 / 5)
-print(10//2)
+print(10 // 2)
 
 # Print your name
-print("NIKHIL PATEL")
+print("Nikhil Patel")
 
 # Print your college
 print("AKS University")
@@ -87,13 +87,13 @@ print("AKS University")
 print("Full Stack Data Science with Gen AI & Agentic AI")
 
 # Print multiple lines
-print("My name is NIKHIL PATEL")
-print("I am a B.TECH CSE student")
+print("My name is Nikhil Patel")
+print("I completed my B.Tech in CSE")
 print("I am learning Python")
 
 # First Python practice
 print("Hello, World!")
-print("My name is NIKHIL PATEL")
-print("I am a B.TECH CSE student")
+print("My name is Nikhil Patel")
+print("I completed my B.Tech in CSE")
 print("I am learning Python")
 print("I am learning Full Stack Data Science with Gen AI & Agentic AI")
