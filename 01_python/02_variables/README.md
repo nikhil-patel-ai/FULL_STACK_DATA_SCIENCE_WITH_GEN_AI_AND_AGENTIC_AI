@@ -1,470 +1,20 @@
-﻿# Python Variables
+# Python Variables
 
-## 1. Overview
+## Learning Objectives
 
-Variables are one of the most important foundations of Python programming. They help us store data, reuse it, and perform operations on it.
+By the end of this topic, you should be able to create and reassign variables, follow naming rules, use values in expressions, unpack and swap values, and explain basic object references and scope.
 
-A variable is essentially a named location in memory that holds a value.
+## 1. What Is a Variable?
 
-Example:
-
-```python
-name = "Nikhil"
-age = 21
-city = "Maihar"
-```
-
-Here:
-
-- `name` stores `"Nikhil"`
-- `age` stores `21`
-- `city` stores `"Maihar"`
-
----
-
-## 2. What is a Variable?
-
-A variable is a name that refers to a value stored in memory.
-
-In simple language, a variable gives a value a meaningful name so that the program can use it later.
-
-### Syntax
-
-```python
-variable_name = value
-```
-
-### Example
+A **variable** is a name that refers to an object (a value) so a program can use it later.
 
 ```python
 student_name = "Nikhil Patel"
 student_age = 21
-student_height = 5.8
-```
-
-This makes code cleaner and easier to understand.
-
----
-
-## 3. Why Variables Are Important
-
-Variables are important because they allow us to:
-
-1. Store data temporarily during execution
-2. Reuse values multiple times
-3. Perform calculations on stored values
-4. Write cleaner and more readable programs
-5. Build dynamic and logical solutions
-
-Without variables, a program would be static and difficult to manage.
-
----
-
-## 4. How Variables Work in Python
-
-When we assign a value to a variable, Python creates a memory reference to that value.
-
-Example:
-
-```python
-age = 21
-print(age)
-```
-
-Output:
-
-```text
-21
-```
-
-Conceptually:
-
-```text
-age --> 21
-```
-
-This means the variable name `age` points to the value `21`.
-
----
-
-## 5. Creating Variables
-
-A variable is created as soon as a value is assigned to it.
-
-```python
-name = "Nikhil"
 city = "Maihar"
-marks = 90
-```
 
-Python does not require a special declaration before assigning values.
-
-Example:
-
-```python
-x = 10
-```
-
-This is valid Python.
-
----
-
-## 6. Variable Assignment
-
-The `=` operator is called the assignment operator.
-
-It assigns the value on the right side to the variable on the left side.
-
-```python
-name = "Nikhil Patel"
-```
-
-This means:
-
-- `name` is the variable name
-- `"Nikhil Patel"` is the assigned value
-
-Another example:
-
-```python
-result = 10 + 5
-```
-
-Now `result` stores `15`.
-
----
-
-## 7. Reassigning a Variable
-
-A variable can be assigned a new value later.
-
-```python
-age = 21
-print(age)
-
-age = 22
-print(age)
-```
-
-Output:
-
-```text
-21
-22
-```
-
-This is a core feature of variables: their values can change.
-
----
-
-## 8. Variables Can Change Their Value
-
-Python allows us to reuse the same variable name with different values.
-
-```python
-value = 10
-print(value)
-
-value = 25
-print(value)
-
-value = 50
-print(value)
-```
-
-Output:
-
-```text
-10
-25
-50
-```
-
-This is why variables are called variables.
-
----
-
-## 9. Python is Dynamically Typed
-
-Python is dynamically typed, which means we do not need to explicitly specify the type of a variable while creating it.
-
-```python
-x = 10
-x = "Nikhil"
-x = 5.7
-```
-
-Python automatically determines the current data type of the value.
-
-Example:
-
-```python
-value = 10
-print(value)
-
-value = "Hello"
-print(value)
-```
-
-Output:
-
-```text
-10
-Hello
-```
-
----
-
-## 10. Variable Name vs Value
-
-A variable is made of two parts:
-
-- variable name
-- value
-
-Example:
-
-```python
-name = "Nikhil"
-```
-
-Here:
-
-- `name` is the variable name
-- `"Nikhil"` is the value
-
-This is important because the variable is just a label or reference pointing to the stored value.
-
----
-
-## 11. Variable Naming Rules
-
-Python has a few rules for naming variables.
-
-### 11.1 Variable names can contain letters
-
-```python
-name = "Nikhil"
-```
-
-### 11.2 Variable names can contain numbers
-
-```python
-student1 = "Ankit"
-```
-
-### 11.3 Variable names cannot start with a number
-
-```python
-1student = "Nikhil"   # Invalid
-```
-
-### 11.4 Underscore is allowed
-
-```python
-student_name = "Nikhil Patel"
-```
-
-### 11.5 Spaces are not allowed
-
-```python
-student name = "Nikhil"   # Invalid
-```
-
-Use:
-
-```python
-student_name = "Nikhil"
-```
-
-### 11.6 Hyphen is not allowed
-
-```python
-student-name = "Nikhil"   # Invalid
-```
-
-### 11.7 Variable names are case-sensitive
-
-```python
-name = "Nikhil"
-Name = "Patel"
-```
-
-These are different variables.
-
-### 11.8 Python keywords cannot be used as variable names
-
-```python
-class = "Python"   # Invalid
-```
-
-`class` is a reserved keyword in Python.
-
----
-
-## 12. Valid and Invalid Variable Names
-
-### Valid examples
-
-```python
-name = "Nikhil"
-student_name = "Ankit"
-student1 = "Patel"
-_marks = 98
-total_marks = 500
-```
-
-### Invalid examples
-
-```python
-1name = "Nikhil"        # starts with a number
-student-name = "Ankit"  # hyphen not allowed
-student name = "Patel"   # space not allowed
-class = "Python"        # keyword not allowed
-```
-
----
-
-## 13. Meaningful Variable Names
-
-Variable names should be clear and descriptive.
-
-### Good examples
-
-```python
-student_name = "Nikhil Patel"
-total_marks = 450
-mobile_number = 9876543210
-```
-
-### Bad examples
-
-```python
-x = "Nikhil Patel"
-a = 450
-m = 9876543210
-```
-
-Readable names make the code easier to understand.
-
----
-
-## 14. Python Naming Convention
-
-Python commonly follows `snake_case` naming style.
-
-### Examples
-
-```python
-employee_name
-total_marks
-mobile_number
-date_of_birth
-```
-
-This is the preferred style in Python programming.
-
----
-
-## 15. Assigning Different Types of Values
-
-A variable can store different kinds of values.
-
-```python
-name = "Nikhil"
-age = 21
-height = 5.8
-is_student = True
-```
-
-This shows that Python variables can hold different data types.
-
----
-
-## 16. Printing Variables
-
-The `print()` function is used to display variable values.
-
-```python
-name = "Nikhil Patel"
-age = 21
-
-print(name)
-print(age)
-```
-
-Output:
-
-```text
-Nikhil Patel
-21
-```
-
----
-
-## 17. Printing Text and Variables Together
-
-```python
-name = "Nikhil Patel"
-age = 21
-
-print("My name is", name)
-print("My age is", age)
-```
-
-Output:
-
-```text
-My name is Nikhil Patel
-My age is 21
-```
-
----
-
-## 18. Using Variables in Calculations
-
-Variables can be used with arithmetic operations.
-
-```python
-a = 10
-b = 20
-
-sum_result = a + b
-print(sum_result)
-```
-
-Output:
-
-```text
-30
-```
-
-Another example:
-
-```python
-price = 60
-quantity = 3
-
-total = price * quantity
-print(total)
-```
-
-Output:
-
-```text
-180
-```
-
----
-
-## 19. Multiple Assignment
-
-Python allows us to assign multiple values to multiple variables in a single line.
-
-```python
-name, age, city = "Nikhil Patel", 21, "Maihar"
-print(name)
-print(age)
+print(student_name)
+print(student_age)
 print(city)
 ```
 
@@ -476,491 +26,295 @@ Nikhil Patel
 Maihar
 ```
 
----
-
-## 20. Assigning the Same Value to Multiple Variables
-
-```python
-a = b = c = 200
-print(a)
-print(b)
-print(c)
-```
-
-Output:
+Think of a variable as a label connected to a value:
 
 ```text
-200
-200
-200
+student_age ───► 21
 ```
 
-This assigns the same value to all three variables.
+Python manages objects and memory automatically. A variable is not a permanently fixed box.
 
----
+## 2. Assignment and Reassignment
 
-## 21. Unpacking Values into Variables
+Syntax: `variable_name = value`
 
-Python can unpack values from a collection into separate variables.
+The `=` operator assigns the result on the right to the name on the left.
 
 ```python
-numbers = (20, 30, 40)
-x, y, z = numbers
+first_number = 10
+second_number = 5
+total = first_number + second_number
+print(total)  # 15
 
-print(x)
-print(y)
-print(z)
-```
-
-Output:
-
-```text
-20
-30
-40
-```
-
-This is useful when working with tuples and sequences.
-
----
-
-## 22. Swapping Variables
-
-Swapping means exchanging values between two variables.
-
-```python
-a = 50
-b = 100
-
-print("Before swapping:")
-print(a, b)
-
-a, b = b, a
-
-print("After swapping:")
-print(a, b)
-```
-
-Output:
-
-```text
-Before swapping:
-50 100
-After swapping:
-100 50
-```
-
-Python makes this easy with tuple unpacking.
-
----
-
-## 23. Checking the Type of a Variable
-
-The `type()` function is used to check the data type of a variable.
-
-```python
-name = "Nikhil"
-age = 21
-
-print(type(name))
-print(type(age))
-```
-
-Output:
-
-```text
-<class 'str'>
-<class 'int'>
-```
-
-This helps us understand what kind of value a variable stores.
-
----
-
-## 24. Variables and Objects in Python
-
-In Python, a variable is not just a box; it is a name that points to an object in memory.
-
-```python
-age = 21
-```
-
-This can be understood as:
-
-```text
-age --> 21
-```
-
-If we assign a new value later:
-
-```python
-age = 25
-```
-
-Now `age` points to `25` instead of `21`.
-
----
-
-## 25. Multiple Variables Referring to the Same Object
-
-Two variables can point to the same value.
-
-```python
-a = 100
-b = a
-
-print(a)
-print(b)
-```
-
-Both variables refer to the same object value `100`.
-
----
-
-## 26. The id() Function
-
-The `id()` function returns the identity of an object.
-
-```python
-a = 100
-b = a
-
-print(id(a))
-print(id(b))
-```
-
-This can help us check whether two variables refer to the same memory object.
-
----
-
-## 27. Reassignment and Object References
-
-When one variable is reassigned, it does not automatically change another variable unless both refer to the same object.
-
-```python
-a = 10
-b = a
-
-a = 20
-
-print(a)
-print(b)
-```
-
-Output:
-
-```text
-20
-10
-```
-
-This demonstrates that reassigning `a` does not change `b`.
-
----
-
-## 28. Variables and Memory
-
-Variables are stored in memory while the program is executing. Python manages this automatically.
-
-```python
-name = "Python"
-```
-
-The name `name` refers to a string object containing `Python`.
-
-When assigned another value:
-
-```python
-name = "Java"
-```
-
-The name now refers to the new object `Java`.
-
----
-
-## 29. Deleting a Variable
-
-The `del` statement removes a variable name from memory.
-
-```python
-age = 21
-del age
-```
-
-If we try to use the variable afterward, Python raises an error.
-
-```python
-print(age)
-```
-
-This causes a `NameError`.
-
----
-
-## 30. Files in This Section
-
-This folder contains the following files:
-
-### 30.1 Variables.py
-
-This file contains practical examples of variables, including:
-
-- variable creation
-- reassignment
-- arithmetic using variables
-- multiple assignment
-- same value assignment
-- unpacking
-- swapping
-- type checking
-
-### 30.2 Variables.ipynb
-
-This is the notebook version of the variables lesson. It is useful for interactive learning and visual execution of code.
-
-### 30.3 README.md
-
-This file explains the theory and examples for the variables topic.
-
-### 30.4 Trainer_Notes.pdf
-
-This file contains reference notes from the trainer.
-
----
-
-## 31. Practice Examples from Variables.py
-
-The practice file includes code such as:
-
-```python
-name = "Nikhil Patel"
-age = 21
-city = "Maihar"
-print(name)
-print(age)
-print(city)
-```
-
-```python
-num1 = 10
-num2 = 20
-sum_result = num1 + num2
-print("Sum:", sum_result)
-```
-
-```python
-name, age, city = "Nikhil Patel", 21, "Maihar"
-print(name)
-print(age)
-print(city)
-```
-
-```python
-a = 50
-b = 100
-a, b = b, a
-print(a, b)
-```
-
-```python
-name = "Ankit"
-age = 21
-print(type(name))
-print(type(age))
-```
-
-These examples are useful for understanding variables in real practice.
-
----
-
-## 32. Learning Outcome
-
-After completing this topic, the learner should be able to:
-
-1. understand what a variable is
-2. assign values correctly
-3. use meaningful variable names
-4. reassign values when needed
-5. perform calculations using variables
-6. use multiple assignment and unpacking
-7. swap variables efficiently
-8. check the type of values
-9. understand how Python manages variable references in memory
-
----
-
-## 33. Conclusion
-
-Variables are the foundation of Python programming. They help us store, reuse, and manipulate data in a clean and structured way.
-
-Without variables, programming would be much more difficult and less flexible. Every future topic in Python depends on understanding variables correctly.
-
----
-
-## 34. Common Mistakes with Variables
-
-### 34.1 Starting a variable name with a number
-
-```python
-1name = "Nikhil"
-```
-
-This is invalid.
-
-Correct version:
-
-```python
-name1 = "Nikhil"
-```
-
-### 34.2 Using spaces in variable names
-
-```python
-student name = "Nikhil"
-```
-
-This is invalid.
-
-Correct version:
-
-```python
-student_name = "Nikhil"
-```
-
-### 34.3 Using Python keywords as variable names
-
-```python
-class = "Python"
-```
-
-This is invalid because `class` is a reserved keyword in Python.
-
-### 34.4 Using an undefined variable
-
-```python
-print(name)
-```
-
-If `name` is not defined first, Python raises a `NameError`.
-
-### 34.5 Confusing `=` and `==`
-
-- `=` is used for assignment
-- `==` is used for comparison
-
-```python
-age = 21
-print(age == 21)
-```
-
----
-
-## 35. Best Practices for Variables
-
-- Use meaningful and descriptive names
-- Follow `snake_case` naming style
-- Avoid single-letter names unless necessary
-- Do not use Python keywords
-- Keep variable names easy to understand
-- Use uppercase names for constants by convention
-
-### Good examples
-
-```python
-employee_name = "Nikhil Patel"
-total_marks = 332
-mobile_number = 9876543210
-company_name = "ABC"
-```
-
-### Avoid
-
-```python
-a = "Nikhil Patel"
-x = 332
-m = 9876543210
-```
-
----
-
-## 36. Quick Reference Examples
-
-### Basic variable
-
-```python
-name = "Nikhil Patel"
-```
-
-### Multiple variables
-
-```python
-name = "Nikhil Patel"
-age = 21
-city = "Maihar"
-```
-
-### Multiple assignment
-
-```python
-a, b, c = 10, 20, 30
-```
-
-### Same value assigned to multiple variables
-
-```python
-a = b = c = 100
-```
-
-### Reassignment
-
-```python
 age = 21
 age = 22
+print(age)  # 22
 ```
 
-### Calculation
+Reassignment changes what the name refers to; it does not modify an immutable integer object in place.
+
+## 3. Dynamic Typing
+
+Python is dynamically typed: you do not declare a variable's type in advance. The type belongs to the object currently referenced by the name.
 
 ```python
-price = 100
-quantity = 5
+value = 10
+print(value, type(value))
 
-total = price * quantity
+value = "Python"
+print(value, type(value))
+
+value = 5.5
+print(value, type(value))
 ```
 
-### Swapping
+Output:
+
+```text
+10 <class 'int'>
+Python <class 'str'>
+5.5 <class 'float'>
+```
+
+Detailed study of `int`, `float`, `str`, and `bool` belongs to the Data Types topic.
+
+## 4. Variable Naming Rules
+
+Python identifiers:
+1. May contain letters, digits, and underscores.
+2. Cannot begin with a digit.
+3. Cannot contain spaces or hyphens.
+4. Are case-sensitive: `name`, `Name`, and `NAME` are different.
+5. Cannot be Python keywords such as `class`, `if`, or `for`.
+6. May begin with an underscore.
+
+Valid:
 
 ```python
-a = 10
-b = 20
-a, b = b, a
+student_name = "Nikhil Patel"
+student2 = "Aarav"
+_marks = 90
+total_marks = 450
 ```
 
-### Checking type
+Invalid examples are comments so this code remains executable:
 
 ```python
-value = 100
-print(type(value))
+# 2student = "Nikhil"  # Cannot start with a digit
+# student-name = "Nikhil"  # Hyphen is not allowed
+# student name = "Nikhil"  # Spaces are not allowed
+# class = "Python"  # 'class' is a keyword
 ```
 
-### Deleting a variable
+## 5. Meaningful Names and snake_case
+
+Choose names that explain the purpose of the value. Python commonly uses **snake_case** for variables and functions.
 
 ```python
-name = "Nikhil Patel"
-del name
+# Less descriptive
+x = 450
+
+# More descriptive
+total_marks = 450
+student_name = "Nikhil Patel"
+date_of_birth = "2005-01-01"
 ```
 
----
+## 6. Printing Variables and Using Expressions
 
-## 37. Final Summary
+Use `print()` to display values. Variables can also be used in calculations.
 
-In this topic, we learned that variables are the basic building blocks of Python programs. They allow us to store values, change them, reuse them, and work with real data in a structured way.
+```python
+student_name = "Nikhil Patel"
+student_age = 21
+price = 60
+quantity = 3
+total_price = price * quantity
 
-The most important things to remember are:
+print("Name:", student_name)
+print("Age:", student_age)
+print("Total price:", total_price)
+```
 
-- variables hold values
-- names should be meaningful
-- they can be reassigned
-- they can store different types
-- they are essential for calculations and logic
+Output:
 
-This topic forms the foundation for all future Python learning.
+```text
+Name: Nikhil Patel
+Age: 21
+Total price: 180
+```
+
+## 7. Multiple Assignment
+
+Assign different values to multiple names in one statement:
+
+```python
+student_name, age, city = "Nikhil Patel", 21, "Maihar"
+print(student_name, age, city)
+```
+
+The number of target names must match the number of supplied values.
+
+## 8. Assigning One Value to Multiple Names
+
+```python
+first_score = second_score = third_score = 100
+print(first_score, second_score, third_score)
+```
+
+All names refer to the same object. Be careful with mutable objects such as lists: changing the shared list through one name is visible through the others.
+
+## 9. Unpacking Values
+
+Unpacking assigns items from an iterable to multiple names.
+
+```python
+marks = (80, 90, 95)
+math_marks, science_marks, english_marks = marks
+print(math_marks, science_marks, english_marks)
+```
+
+## 10. Swapping Variables
+
+Python supports swapping without a temporary variable:
+
+```python
+first_value = 50
+second_value = 100
+
+first_value, second_value = second_value, first_value
+
+print(first_value)   # 100
+print(second_value)  # 50
+```
+
+## 11. Checking Type and Object Identity
+
+`type()` returns the type of the referenced object.
+
+```python
+student_name = "Nikhil Patel"
+student_age = 21
+print(type(student_name))
+print(type(student_age))
+```
+
+Multiple names can refer to the same object:
+
+```python
+first_number = 100
+second_number = first_number
+
+print(first_number is second_number)
+print(id(first_number))
+print(id(second_number))
+```
+
+`id()` returns an object's identity. Its numeric result is implementation-dependent; do not treat it as a portable memory address.
+
+## 12. Reassignment and References
+
+```python
+first_number = 10
+second_number = first_number
+first_number = 20
+
+print(first_number)   # 20
+print(second_number)  # 10
+```
+
+Rebinding `first_number` does not rebind `second_number`. This example uses integers, which are immutable.
+
+## 13. Deleting a Name
+
+The `del` statement removes a name binding. It does not promise that the object is immediately removed from memory; Python manages object lifetime.
+
+```python
+temporary_value = 50
+print(temporary_value)
+del temporary_value
+# print(temporary_value)  # Uncomment to see NameError
+```
+
+## 14. Constants by Convention
+
+Python does not enforce ordinary variables as constants. By convention, names intended not to be reassigned are written in uppercase.
+
+```python
+PI = 3.14159
+MAX_ATTEMPTS = 3
+COLLEGE_NAME = "AKS University"
+```
+
+Uppercase communicates intent; it does not prevent reassignment.
+
+## 15. Local and Global Scope (Introduction)
+
+A name created inside a function is local to that function by default. A name defined at module level is global to that module.
+
+```python
+college_name = "AKS University"
+
+def show_details():
+    student_name = "Nikhil Patel"  # Local name
+    print(student_name)
+    print(college_name)  # Reads the module-level name
+
+show_details()
+```
+
+Detailed scope rules, including `global` and `nonlocal`, are studied with Functions.
+
+## 16. Variable Name vs Function Name
+
+A variable name refers to an object. A function name refers to a function object, which can be called using parentheses.
+
+```python
+student_name = "Nikhil Patel"
+
+def greet_student():
+    print("Hello", student_name)
+
+greet_student()
+```
+
+## 17. Common Mistakes
+
+- Starting a name with a digit.
+- Using spaces, hyphens, or reserved keywords in a name.
+- Mixing uppercase and lowercase letters.
+- Using a name before assigning it.
+- Confusing assignment (`=`) with comparison (`==`).
+
+```python
+age = 21
+is_adult = age >= 18
+print(is_adult)  # True
+```
+
+## 18. Practice Tasks
+
+Try these without looking at a solution:
+
+1. Create variables for your name, age, city, and course. Print them with clear labels.
+2. Store two numbers, then print their sum, difference, product, and quotient.
+3. Swap two values and print them before and after swapping.
+4. Unpack a tuple containing three subject marks into meaningful variable names.
+5. Create a constant-by-convention named `PASS_MARKS` and use it in a comparison.
+
+## Files in This Topic
+
+- `README.md` — concept notes and examples.
+- `variables.ipynb` — interactive explanations and experiments.
+- `variables.py` — runnable Python practice script.
+
+## Quick Revision
+
+- A variable is a name bound to an object.
+- `=` assigns; `==` compares.
+- Python uses dynamic typing.
+- Use valid, meaningful `snake_case` names.
+- Multiple assignment, unpacking, and swapping are supported.
+- `type()` checks type; `id()` returns object identity.
+- `del` removes a name binding, not necessarily the object immediately.
+- Uppercase constant names are a convention, not enforced constants.
