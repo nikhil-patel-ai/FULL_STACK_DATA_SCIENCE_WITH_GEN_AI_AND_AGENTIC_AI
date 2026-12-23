@@ -136,7 +136,7 @@ This file explains the use of comments in Python.
 It covers:
 
 - single-line comments using `#`
-- multi-line comments using triple quotes
+- multi-line comments using repeated `#` and triple-quoted strings
 - why comments are useful in code
 
 This is a beginner-level file to understand code readability.
@@ -215,7 +215,7 @@ By the end of this section, the learner should understand:
 - Python basics and purpose
 - how to write a simple program
 - how `print()` works
-- single-line and multi-line comments
+- single-line comments and multi-line strings
 - Python keywords
 - variables and values
 - case sensitivity
@@ -232,13 +232,13 @@ By the end of this section, the learner should understand:
 Open a terminal in this folder and run:
 
 ```bash
-python Comments.py
+python comments.py
 ```
 
 or:
 
 ```bash
-python Introduction.py
+python introduction.py
 ```
 
 or:
