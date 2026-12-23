@@ -208,6 +208,12 @@ It helps reinforce the learning material and acts as an additional learning supp
 
 ---
 
+## 5.9 practice.ipynb
+
+A beginner practice notebook covering printing, arithmetic, comments, variables, keywords, case sensitivity, and indentation.
+
+---
+
 ## 6. Important Topics Learned in This Folder
 
 By the end of this section, the learner should understand:
