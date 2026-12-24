@@ -307,6 +307,7 @@ Try these without looking at a solution:
 - `README.md` — concept notes and examples.
 - `variables.ipynb` — interactive explanations and experiments.
 - `variables.py` — runnable Python practice script.
+- `practice.ipynb` — independent exercises for variables, naming, assignment, unpacking and references.
 
 ## Quick Revision
 
