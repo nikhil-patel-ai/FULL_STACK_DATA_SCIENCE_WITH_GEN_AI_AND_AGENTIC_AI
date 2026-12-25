@@ -1,7 +1,6 @@
-```markdown
 # Python Data Types Notebook
 
-This README explains the `DataTypes.ipynb` notebook in simple words with more details.
+This README explains the `datatypes.ipynb` notebook in simple words with more details.
 
 ## What this notebook teaches
 
@@ -21,7 +20,7 @@ It shows:
 
 ## How to open and run
 
-1. Open `DataTypes.ipynb` in VS Code or Jupyter Notebook.
+1. Open `datatypes.ipynb` in VS Code or Jupyter Notebook.
 2. Run each cell from top to bottom.
 3. Read the text and check the code outputs.
 4. Try changing values to learn faster.
@@ -230,3 +229,9 @@ This notebook is a beginner-friendly guide to Python data types. It helps you le
 - how values are stored
 - the difference between types
 - basic Python coding with data types
+
+## Files
+
+- `datatypes.ipynb` — interactive examples.
+- `datatypes.py` — runnable examples.
+- `practice.ipynb` — independent exercises.
