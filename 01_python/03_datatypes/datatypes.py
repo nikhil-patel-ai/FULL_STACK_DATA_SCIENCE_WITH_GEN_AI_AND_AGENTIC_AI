@@ -1,5 +1,5 @@
 '''Data Types
-Integer - numbers from 0 to 9 (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)
+Integer - whole numbers, including negative numbers and zero
 Float - decimal values, example - 56.57, 0.01, 5.78
 Boolean - True and False
 Complex - a + bj
@@ -30,3 +30,17 @@ print(x)
 print(y)
 print(type(x))
 print(type(y))
+
+# Text and collection examples
+student_name = "Nikhil Patel"
+marks = [80, 90, 95]
+coordinates = (10, 20)
+number_range = range(1, 10)
+student = {"name": student_name, "marks": marks}
+unique_numbers = {1, 2, 2, 3}
+fixed_set = frozenset([1, 2, 3])
+missing_value = None
+
+for value in (student_name, marks, coordinates, number_range, student,
+              unique_numbers, fixed_set, missing_value):
+    print(value, type(value))
