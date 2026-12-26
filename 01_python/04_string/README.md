@@ -1828,3 +1828,10 @@ strip()   → removes characters from the ends
 - `join()` returns a string.
 - `strip()`, `lstrip()`, and `rstrip()` work on the ends of a string.
 - String methods generally return a new string instead of changing the original string.
+
+## Files in this topic
+
+- `string.ipynb` — interactive learning examples.
+- `string_py.py` — runnable examples.
+- `practice.ipynb` — 17 independent exercises.
+- `notes_section/` — trainer notes and string cheat sheets.
