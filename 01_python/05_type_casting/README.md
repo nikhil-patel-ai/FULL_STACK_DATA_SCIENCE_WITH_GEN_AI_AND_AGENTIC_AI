@@ -633,3 +633,22 @@ complex("10+5j")     # Works
 17. `str()` can convert values of different data types into strings.
 
 ---
+
+---
+
+# Practice Exercises
+
+Try these in `typecasting.ipynb` before checking the examples above.
+
+1. Convert `"250"` to an integer.
+2. Convert `"45.75"` to a float.
+3. Predict `int(-12.9)`.
+4. Convert `True` and `False` to integers.
+5. Compare `bool(0)`, `bool(-5)` and `bool(0.0)`.
+6. Compare `bool("")`, `bool("0")` and `bool("False")`.
+7. Convert `25` and `3.14` to strings and check their types.
+8. Convert `"4+6j"` to a complex number.
+9. Create a complex number with real part 8 and imaginary part 3.
+10. Predict what happens with `int("five")`.
+11. Predict what happens with `int("7.5")`.
+12. Convert `"7.5"` to float, then to integer.
