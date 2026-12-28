@@ -535,3 +535,23 @@ print("Python", "Java", "C++", sep=" | ")
 The `print()` function is one of the most basic and important functions in Python. It is used to display output on the screen. We can use it with text, numbers, variables, and calculated values.
 
 We can also control the output using parameters like `sep` and `end`. For inserting variables into text, `format()` and f-strings provide useful ways to create readable output.
+
+
+---
+
+# Practice Exercises
+
+Solve these in `print_function.ipynb` before checking the examples above.
+
+1. Print your full name.
+2. Print `10`, `20`, and `30` on separate lines.
+3. Store your name and age in variables, then print them together.
+4. Print the result of `125 + 75` with a meaningful message.
+5. Print three programming languages in one `print()` statement.
+6. Use `format()` to display your name and learning goal.
+7. Use an f-string to display the result of `45 * 6`.
+8. Use `end` to print `Hello World` on the same line using two print calls.
+9. Use `sep="-"` to print `2026`, `12`, and `28` separated by hyphens.
+10. Use `sep` and `end` together in one `print()` statement.
+11. Predict the output of `print("A", "B", "C", sep=" | ", end=" Done")`.
+12. In Jupyter Notebook, compare `5 + 5` with `print(5 + 5)`. Explain the difference.
