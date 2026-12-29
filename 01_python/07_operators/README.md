@@ -1315,3 +1315,33 @@ print([1, 2] is [1, 2])
 Operators are an important part of Python because they allow us to perform calculations, assign and update values, compare values, combine conditions, and work with the sign of a value.
 
 The main operators covered in this topic are **Arithmetic, Assignment, Relational, Logical, and Unary operators**.
+
+---
+
+# Practice Exercises
+
+Try to solve these exercises yourself before checking any solution. Write your code in the practice section of `operators.ipynb`.
+
+1. Create two variables `a = 25` and `b = 4`. Print their sum, difference, product, division, floor division, remainder, and power.
+2. Store `100` in a variable named `amount`. Increase it by 50 using `+=`, then decrease it by 20 using `-= ` (write the operator as `-=` in Python). Print the final value.
+3. Take two numbers and use all six comparison operators (`==`, `!=`, `>`, `<`, `>=`, `<=`) to compare them.
+4. A student has 75 marks and an attendance value of 80%. Use `and` to check whether marks are at least 40 and attendance is at least 75.
+5. Check whether a person is eligible for a discount if their age is below 12 or above 60. Use `or`.
+6. Use `not` to reverse the result of `10 > 5`.
+7. Create a positive number and print its positive and negative forms using unary operators.
+8. Create two lists with the same values. Use `==` and `is` to compare them. Then assign one list variable to the other and compare again.
+9. Check whether the letter `a` is present in the string `"Data Science"` using `in` and `not in`.
+10. Predict the output of `10 + 2 * 5` and `(10 + 2) * 5`. Then run the expressions to verify.
+11. Use a ternary expression to store `"Pass"` if marks are at least 40; otherwise store `"Fail"`.
+12. Use `bool()` to check the truthiness of `0`, `25`, `""`, `"Python"`, `[]`, and `[1, 2]`.
+
+## Practice Checklist
+
+- [ ] I can explain the difference between `/` and `//`.
+- [ ] I can explain the difference between `=` and `==`.
+- [ ] I can use arithmetic, assignment, comparison, and logical operators.
+- [ ] I understand `==` versus `is`.
+- [ ] I can predict operator precedence and use parentheses.
+- [ ] I have attempted all 12 exercises.
+
+> **Note:** Bitwise operators are covered separately in the `bitwise_operators` subfolder.
