@@ -298,3 +298,30 @@ print("b =", b)
 * Arithmetic and XOR methods are mainly useful for understanding programming concepts.
 * XOR swapping works with **integers**.
 * In Python, there is usually **no reason to use complicated swapping methods** when multiple assignment is available.
+
+---
+
+# Practice Exercises
+
+Try to solve these exercises yourself before checking any solution.
+
+1. Swap two integer variables using multiple assignment.
+2. Swap two numbers using a temporary variable.
+3. Swap two decimal (float) values using multiple assignment.
+4. Swap two string variables and print the result.
+5. Take two integers from the user and swap their values.
+6. Take two names from the user and exchange their values.
+7. Swap three variables in a cycle: `a` gets `b`, `b` gets `c`, and `c` gets the original `a`.
+8. Swap the first and last elements of a list containing at least two items.
+9. Swap two values using addition and subtraction (use numbers, and avoid this method for normal production code).
+10. Swap two integer values using the XOR operator.
+11. Predict the output of `x, y = y, x` when `x = "Python"` and `y = "AI"`, then run the code.
+12. Write a program that accepts two numbers, swaps them, and displays both values before and after swapping.
+
+## Practice Checklist
+
+- [ ] I can explain what swapping means.
+- [ ] I can swap values using a temporary variable.
+- [ ] I can use Python multiple assignment to swap values.
+- [ ] I understand why sequential assignment like `a = b; b = a` does not swap correctly.
+- [ ] I have attempted all 12 exercises.
