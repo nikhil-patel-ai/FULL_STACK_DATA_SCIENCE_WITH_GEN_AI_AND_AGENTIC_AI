@@ -943,3 +943,31 @@ math
 * `floor()` moves a value downward to the nearest integer.
 * `ceil()` moves a value upward to the nearest integer.
 * The `math` module has many more functions that we can learn later.
+
+---
+
+# Practice Exercises
+
+Try these exercises yourself. Use the concepts of modules, imports, and the `math` module.
+
+1. Import the `math` module and find the square root of 144.
+2. Use `math.pow()` to calculate 3 raised to the power 4.
+3. Use `math.floor()` on 8.75 and print the result.
+4. Use `math.ceil()` on 8.25 and print the result.
+5. Import `math` with the alias `m` and calculate the square root of 225.
+6. Import only `sqrt` and `ceil` from `math`, then use both without the `math.` prefix.
+7. Predict the results of `math.floor(-6.3)` and `math.ceil(-6.3)`, then verify them.
+8. Use `math.factorial()` to calculate the factorial of 5.
+9. Use `math.gcd()` to find the greatest common divisor of 24 and 36.
+10. Create a file named `my_calculator.py` containing an `add(a, b)` function. Import it in another Python file and call the function.
+11. Explain in your own words the difference between a function, a module, a package, and a framework.
+12. Write a small program that takes a number from the user and displays its square root, floor, and ceiling using the `math` module.
+
+## Practice Checklist
+
+- [ ] I understand the difference between a function, module, package, and framework.
+- [ ] I can import a module using `import`.
+- [ ] I can use an alias with `as`.
+- [ ] I can import specific functions using `from ... import ...`.
+- [ ] I can use the basic functions of the `math` module.
+- [ ] I have attempted all 12 exercises.
