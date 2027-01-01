@@ -765,3 +765,32 @@ or:
 ```python
 float(input())
 ```
+
+
+---
+
+# Practice Exercises
+
+Try to solve these exercises yourself before checking any solution.
+
+1. Take the user's name as input and print a greeting.
+2. Take the user's age as input, convert it to an integer, and print its type.
+3. Take two integers and print their sum, difference, product, and quotient.
+4. Take a decimal number as input and display its value and data type.
+5. Take three space-separated names using one `input()` statement and `split()`.
+6. Take three integers in one line using `map()` and print their average.
+7. Take a length and width as input and calculate the area of a rectangle.
+8. Take a temperature in Celsius and convert it to Fahrenheit.
+9. Take a number as input and display its square and cube.
+10. Take a user's answer as text and convert only `"true"` or `"false"` (case-insensitive) into a Boolean value using conditional logic. Do not use `bool(input())`.
+11. Take two numbers in one line and display the larger number.
+12. Build a simple bill calculator that takes item price and quantity, then displays the total amount.
+
+## Practice Checklist
+
+- [ ] I understand that `input()` returns a string.
+- [ ] I can convert input using `int()` and `float()`.
+- [ ] I can take multiple values using `split()`.
+- [ ] I can convert multiple values using `map()`.
+- [ ] I can use input values in calculations.
+- [ ] I can solve the exercises without copying a solution.
