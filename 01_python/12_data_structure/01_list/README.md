@@ -388,3 +388,33 @@ Output:
 ```
 
 This example shows common list functions such as `append()`, `insert()`, `remove()`, `len()`, and slicing.
+
+
+---
+
+# Practice Exercises
+
+Solve these exercises using Python lists. Try them yourself before looking for solutions.
+
+1. Create a list containing five numbers and print the list and its length.
+2. Create a list of five names. Print the first, third, and last names using indexing.
+3. Print the second-last element using negative indexing.
+4. Given `numbers = [5, 10, 15, 20, 25, 30]`, print the elements from index 1 to 4.
+5. Reverse a list using slicing without using `reverse()`.
+6. Change the second element of a list and print the updated list.
+7. Add one value using `append()` and add multiple values using `extend()`. Explain the difference through the resulting lists.
+8. Insert a value at index 2, then remove the first occurrence of a chosen value.
+9. Use `count()` and `index()` to find the frequency and first position of a value.
+10. Sort a list in ascending and descending order. Then use `pop()` to remove an element.
+11. Loop through a list and print each index with its value using `enumerate()`.
+12. Use list comprehension to create squares of numbers from 1 to 10 and another list containing only even numbers.
+
+## Practice Checklist
+
+- [ ] I can create and access list elements using positive and negative indexing.
+- [ ] I understand slicing and step slicing.
+- [ ] I can update, add, and remove list elements.
+- [ ] I understand the difference between `append()` and `extend()`.
+- [ ] I can use common list methods such as `count()`, `index()`, `sort()`, and `pop()`.
+- [ ] I can loop through a list using `for` and `enumerate()`.
+- [ ] I can write a basic list comprehension.
